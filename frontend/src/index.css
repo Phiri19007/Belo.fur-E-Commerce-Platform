@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: #ffffff;
+    color: #1e293b; /* slate-800 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+}
+
+/* 1. Brand Logo */
+.text-brand-logo {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #020617; /* slate-950 */
+}
+
+/* 2. Eyebrow / Kicker Labels */
+.text-eyebrow {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #94a3b8; /* slate-400 */
+}
+
+/* 3. Headings */
+.text-hero-title {
+  font-size: 2.25rem;
+  line-height: 1.12;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #020617;
+}
+@media (min-width: 640px) {
+  .text-hero-title {
+    font-size: 3rem;
+  }
+}
+@media (min-width: 1024px) {
+  .text-hero-title {
+    font-size: 3.75rem;
+  }
+}
+
+.text-section-title {
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #020617;
+}
+@media (min-width: 640px) {
+  .text-section-title {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+}
+
+.text-banner-title {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+@media (min-width: 640px) {
+  .text-banner-title {
+    font-size: 2.25rem;
+  }
+}
+
+.text-card-overlay-title {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.text-product-title {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  color: #0f172a; /* slate-900 */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.text-footer-heading {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0f172a;
+}
+
+/* 4. Body & Supporting Copy */
+.text-body-lg {
+  font-size: 0.875rem;
+  line-height: 1.625;
+  font-weight: 400;
+  color: #475569; /* slate-600 */
+}
+@media (min-width: 640px) {
+  .text-body-lg {
+    font-size: 1rem;
+  }
+}
+
+.text-body-sm {
+  font-size: 0.75rem;
+  line-height: 1.625;
+  font-weight: 400;
+}
+@media (min-width: 640px) {
+  .text-body-sm {
+    font-size: 0.875rem;
+  }
+}
+
+.text-footer-link {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 500;
+  color: #475569;
+  transition: color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+.text-footer-link:hover {
+  color: #0f172a;
+}
+
+/* 5. Pricing & Buttons */
+.text-price {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 800;
+  color: #020617;
+}
+
+.text-price-old {
+  font-size: 0.625rem;
+  line-height: 0.875rem;
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.text-btn-label {
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* 6. Tiny Badges & Micro Text */
+  .text-micro {
+    font-size: 0.625rem; /* 10px */
+    line-height: 0.875rem;
+  }
